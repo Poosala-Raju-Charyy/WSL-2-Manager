@@ -47,8 +47,8 @@ Common fixes for installation, startup, networking, and DNS issues when running 
     No internet or broken DNS resolution inside WSL: Inspect /etc/resolv.conf inside Linux. If auto-generated DNS fails behind a VPN or corporate proxy, configure WSL networking in %UserProfile%\.wslconfig:
 
     [wsl2]
-networkingMode=mirrored
-dnsTunneling=true
+   networkingMode=mirrored
+   dnsTunneling=true
 
 Apply changes by running wsl --shutdown in PowerShell.
 
