@@ -56,9 +56,9 @@ VPN blocks WSL traffic: VPNs often alter virtual network adapters and routing ta
 
 Cannot reach WSL services from Windows (or vice versa): Verify the distribution is running with wsl --list --verbose, confirm the service binds to 0.0.0.0 rather than only 127.0.0.1 when accessed externally, and check Windows Defender Firewall rules if connections time out.
 
-_<ElicitationsGroup message="Want to expand this README further?">
-  <Elicitation label="Generate GitHub repository topics for WSL" query="Generate GitHub repository topics for a Windows Subsystem for Linux (WSL) project to boost discoverability."/>
-  <Elicitation label="Add a .wslconfig configuration reference table" query="Create a concise .wslconfig reference table for a Windows Subsystem for Linux (WSL) GitHub README."/>
-</ElicitationsGroup>_
+   _<ElicitationsGroup message="Want to expand this README further?">
+     <Elicitation label="Generate GitHub repository topics for WSL" query="Generate GitHub repository topics for a Windows          Subsystem for Linux (WSL) project to boost discoverability."/>
+     <Elicitation label="Add a .wslconfig configuration reference table" query="Create a concise .wslconfig reference table for a Windows Subsystem for Linux (WSL) GitHub README."/>
+   </ElicitationsGroup>_
 
   
